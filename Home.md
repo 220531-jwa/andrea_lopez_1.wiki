@@ -12,3 +12,8 @@ Worked on yesterday: Set up a new project and layout my architectural applicatio
 Working on today: Making sure that I have all or majorty of my database fields and start on the frontend: login 
 Trouble: overthinking my database.
 
+__6/27/2022__
+Worked on during the weekend: completing designing the back-end and working a bit on the front end 
+Work on today: complete login user and look into testing 
+Trouble: my database and java project not collating with the same values. it wasn't recognizing the variables ex. in java the date type and suing the right date for SQL.
+
