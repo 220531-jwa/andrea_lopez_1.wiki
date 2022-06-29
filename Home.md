@@ -17,3 +17,14 @@ Worked on during the weekend: completing designing the back-end and working a bi
 Work on today: complete login user and look into testing 
 Trouble: my database and java project not collating with the same values. it wasn't recognizing the variables ex. in java the date type and suing the right date for SQL.
 
+__6/28/2022__
+Worked on yesterday: testing htto method on postman
+Working on today: inputting the user login and going to the home page
+Touble: just troubleshooting 
+
+__6/28/2022__
+worked on yesterday: Creating my user logging (HTML, CSS)
+working on today: planning on creating Junit test and cucumber 
+Trouble: troubleshooting 
+
+
