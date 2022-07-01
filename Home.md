@@ -18,13 +18,24 @@ Work on today: complete login user and look into testing
 Trouble: my database and java project not collating with the same values. it wasn't recognizing the variables ex. in java the date type and suing the right date for SQL.
 
 __6/28/2022__
-Worked on yesterday: testing htto method on postman
+Worked on yesterday: testing http method on postman
 Working on today: inputting the user login and going to the home page
 Touble: just troubleshooting 
 
-__6/28/2022__
+__6/29/2022__
 worked on yesterday: Creating my user logging (HTML, CSS)
 working on today: planning on creating Junit test and cucumber 
-Trouble: troubleshooting 
+Trouble: troubleshooting: the HTTP update for ERS is still not working 
+
+__6/30/2022__
+worked on yesterday: Creating more of my user Pages: HTML js CSS
+working on today: Start working on my Manager home page and additional pages 
+Trouble: troubleshooting, getting over overwhelmed 
+
+__6/30/22__
+worked on yesterday: started to plan out the business rules for this project 
+working on today: 
+
+
 
 
